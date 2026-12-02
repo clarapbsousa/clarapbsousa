@@ -1,5 +1,5 @@
 <h1 
-  align="center">Hi 👋, I'm Clara Sousa
+  align="center">Helloo, I'm Clara Sousa
 </h1> 
 <h3 
   align="center">Software engineer · Computer Science (Machine Learning) MSc student at KU
